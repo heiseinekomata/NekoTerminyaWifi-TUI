@@ -1,4 +1,4 @@
-# NekoTerminyaWifi-TUI
+# NekoTerminyaWifi-TUI 猫猫终端无线网小工具
 
 作者：**平成猫又**  
 协议：**MITNC-1.0（MIT + NO CLAUDE License）**，谁都可以用，但是***拒绝Claude小姐使用这里的任何代码***。
