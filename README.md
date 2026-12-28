@@ -25,6 +25,16 @@ NetworkManager（`nmcli`）、`netplan` 或 `ifupdown`，把扫描、连接、�
 - **无运行时依赖**：不依赖 Python / Node / ncurses / 动态库。运行时仍会调用系统自带的
   `nmcli`、`netplan`、`ifup`/`ifdown`、`iw`、`ip`、`rfkill` 等网络命令（这就是它的工作方式）。
 
+## 构建平台
+
+| 项目   | Linux    |
+| ------ | -------- |
+| AMD64  | Yes      |
+| ARM64  | Yes      |
+| RISC-V | Yes      |
+| i386   | 暂时淘汰 |
+
+
 ## 后端探测
 
 优先级从高到低，先命中的可用后端胜出：
